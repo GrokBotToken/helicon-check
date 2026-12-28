@@ -1,0 +1,30 @@
+name: helicon-check example
+
+on:
+  workflow_dispatch:
+  pull_request:
+  push:
+    branches: [main]
+
+jobs:
+  scan:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      # In another repository, use the published action instead:
+      # uses: GrokBotToken/helicon-check@main
+      - name: Scan for post-Helicon issues
+        id: helicon
+        uses: ./
+        with:
+          path: .
+          fail-on: error
+          max-log-range: '100'
+
+      - name: Show counts
+        if: always()
+        run: |
+          echo "Errors:   ${{ steps.helicon.outputs.errors }}"
+          echo "Warnings: ${{ steps.helicon.outputs.warnings }}"
+          echo "Infos:    ${{ steps.helicon.outputs.infos }}"

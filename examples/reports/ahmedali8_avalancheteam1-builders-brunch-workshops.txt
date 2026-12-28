@@ -1,0 +1,14 @@
+Repository: https://github.com/ahmedali8/avalancheteam1-builders-brunch-workshops
+Commit: 4735d3486d2446ea8db8d4988649b7ae466d9550 (committed 2026-12-09T10:57:52Z)
+Command: node bin/helicon-check.mjs <clone> --fail-on none
+Scanned read-only from a shallow clone on 2026-12-28.
+
+helicon-check: scanned 31 file(s) in ahmedali8/avalancheteam1-builders-brunch-workshops (eth_getLogs range limit: 100 blocks)
+
+packages/guestbook/app/app/components/Feed.tsx:56:9  warning  log-range-limit
+  getContractEvents looks back 2000 blocks (about 2001 blocks), more than 100.
+  > fromBlock: tip > TX_LOOKBACK_BLOCKS ? tip - TX_LOOKBACK_BLOCKS : BigInt(0),
+  fix: The public Fuji RPC caps eth_getLogs at 100 blocks. Split the query into chunks of at most 100 blocks (see chunkBlockRange), or use an endpoint that allows larger ranges. Other endpoints can set their own limit with api-max-blocks-per-request (node default 0 = no limit).
+  source: https://github.com/avalancheteam1/workshops/blob/main/workshops/guestbook/en/README.md , https://docs.avax.network/docs/nodes/chain-configs/primary-network/c-chain
+
+1 finding(s): 0 error, 1 warning, 0 info

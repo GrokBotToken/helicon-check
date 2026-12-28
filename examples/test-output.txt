@@ -1,0 +1,34 @@
+✔ bad fixtures: removed C-Chain methods and namespaces are errors (14.043491ms)
+✔ bad fixtures: python removed methods, wide get_logs range, baseFeePerGas info (2.247462ms)
+✔ bad fixtures: lookback constant, fixed range, unbounded range, hardcoded gas price (0.745069ms)
+✔ bad fixtures: markdown mention of removed methods is flagged (0.571937ms)
+✔ bad fixtures: totals (0.628115ms)
+✔ good fixtures: no findings (0.552133ms)
+✔ comments are not scanned in code (0.201798ms)
+✔ identifiers that merely start with a removed namespace are not flagged (0.142106ms)
+✔ method names inside longer identifiers are not flagged (0.208511ms)
+✔ markdown lines that say a method was removed are not flagged (0.252714ms)
+✔ --no-markdown skips markdown files (1.060144ms)
+✔ log ranges: hex, decimal strings, and exact boundary (0.158378ms)
+✔ log ranges: custom limit (0.110743ms)
+✔ log ranges: earliest to latest is unbounded; blockHash queries are skipped (0.189483ms)
+✔ log ranges: lookback written inline (0.100651ms)
+✔ hardcoded gas price: gwei helpers and zero are handled (0.1267ms)
+✔ baseFeePerGas in a genesis config set to null is not flagged (0.066159ms)
+✔ every finding carries at least one https source, and every rule has sources (0.728097ms)
+✔ chunkBlockRange splits into chunks of at most 100 blocks (0.485122ms)
+✔ CLI: exit 1 on errors by default, 0 when fail-on is none (1.74415ms)
+✔ CLI: json and markdown output (1.911358ms)
+✔ CLI: usage errors exit 2 (0.271188ms)
+✔ CLI: --output writes the report to a file (0.786583ms)
+✔ bin wrapper runs (49.07082ms)
+✔ GitHub Action: writes outputs and summary, fails on errors (52.86353ms)
+✔ GitHub Action: clean path passes, fail-on warning fails on warnings (93.912449ms)
+ℹ tests 26
+ℹ suites 0
+ℹ pass 26
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 313.201813

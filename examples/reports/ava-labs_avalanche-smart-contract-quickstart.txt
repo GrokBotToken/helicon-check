@@ -1,0 +1,38 @@
+Repository: https://github.com/ava-labs/avalanche-smart-contract-quickstart
+Commit: 3ad93abf50fba65e3aab68f23382bcace73968be (committed 2022-06-15T14:58:45-07:00)
+Command: node bin/helicon-check.mjs <clone> --fail-on none
+Scanned read-only from a shallow clone on 2026-12-28.
+
+helicon-check: scanned 14 file(s) in ava-labs/avalanche-smart-contract-quickstart (eth_getLogs range limit: 100 blocks)
+
+hardhat.config.ts:59:7  warning  hardcoded-gas-price
+  gasPrice is hardcoded to 225000000000 wei.
+  > gasPrice: 225000000000,
+  fix: Since Helicon (ACP-283) the C-Chain minimum gas price is set by validator vote and can change. Read the current fee from the RPC (eth_baseFee, eth_gasPrice, eth_feeHistory or eth_maxPriorityFeePerGas) instead of hardcoding it.
+  source: https://docs.avax.network/docs/rpcs/other/guides/txn-fees
+
+hardhat.config.ts:65:7  warning  hardcoded-gas-price
+  gasPrice is hardcoded to 225000000000 wei.
+  > gasPrice: 225000000000,
+  fix: Since Helicon (ACP-283) the C-Chain minimum gas price is set by validator vote and can change. Read the current fee from the RPC (eth_baseFee, eth_gasPrice, eth_feeHistory or eth_maxPriorityFeePerGas) instead of hardcoding it.
+  source: https://docs.avax.network/docs/rpcs/other/guides/txn-fees
+
+hardhat.config.ts:82:7  warning  hardcoded-gas-price
+  gasPrice is hardcoded to 225000000000 wei.
+  > gasPrice: 225000000000,
+  fix: Since Helicon (ACP-283) the C-Chain minimum gas price is set by validator vote and can change. Read the current fee from the RPC (eth_baseFee, eth_gasPrice, eth_feeHistory or eth_maxPriorityFeePerGas) instead of hardcoding it.
+  source: https://docs.avax.network/docs/rpcs/other/guides/txn-fees
+
+hardhat.config.ts:88:7  warning  hardcoded-gas-price
+  gasPrice is hardcoded to 225000000000 wei.
+  > gasPrice: 225000000000,
+  fix: Since Helicon (ACP-283) the C-Chain minimum gas price is set by validator vote and can change. Read the current fee from the RPC (eth_baseFee, eth_gasPrice, eth_feeHistory or eth_maxPriorityFeePerGas) instead of hardcoding it.
+  source: https://docs.avax.network/docs/rpcs/other/guides/txn-fees
+
+scripts/example.js:22:11  warning  hardcoded-gas-price
+  gasPrice is hardcoded to 470000000000 wei.
+  > const gasPrice = 470000000000;
+  fix: Since Helicon (ACP-283) the C-Chain minimum gas price is set by validator vote and can change. Read the current fee from the RPC (eth_baseFee, eth_gasPrice, eth_feeHistory or eth_maxPriorityFeePerGas) instead of hardcoding it.
+  source: https://docs.avax.network/docs/rpcs/other/guides/txn-fees
+
+5 finding(s): 0 error, 5 warning, 0 info

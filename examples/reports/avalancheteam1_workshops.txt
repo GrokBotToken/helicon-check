@@ -1,0 +1,8 @@
+Repository: https://github.com/avalancheteam1/workshops
+Commit: 33f3a9d592ce6ea3f38002a91bcfb4adbd29f4a6 (committed 2026-12-21T12:39:13Z)
+Command: node bin/helicon-check.mjs <clone> --fail-on none
+Scanned read-only from a shallow clone on 2026-12-28.
+
+helicon-check: scanned 36 file(s) in avalancheteam1/workshops (eth_getLogs range limit: 100 blocks)
+
+0 finding(s): 0 error, 0 warning, 0 info

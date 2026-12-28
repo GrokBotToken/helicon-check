@@ -1,0 +1,78 @@
+{
+  "tool": "helicon-check",
+  "root": "ava-labs/avalanche-smart-contract-quickstart",
+  "filesScanned": 14,
+  "maxLogRange": 100,
+  "counts": {
+    "error": 0,
+    "warning": 5,
+    "info": 0
+  },
+  "findings": [
+    {
+      "file": "hardhat.config.ts",
+      "line": 59,
+      "column": 7,
+      "rule": "hardcoded-gas-price",
+      "severity": "warning",
+      "message": "gasPrice is hardcoded to 225000000000 wei.",
+      "advice": "Since Helicon (ACP-283) the C-Chain minimum gas price is set by validator vote and can change. Read the current fee from the RPC (eth_baseFee, eth_gasPrice, eth_feeHistory or eth_maxPriorityFeePerGas) instead of hardcoding it.",
+      "sources": [
+        "https://docs.avax.network/docs/rpcs/other/guides/txn-fees"
+      ],
+      "excerpt": "gasPrice: 225000000000,"
+    },
+    {
+      "file": "hardhat.config.ts",
+      "line": 65,
+      "column": 7,
+      "rule": "hardcoded-gas-price",
+      "severity": "warning",
+      "message": "gasPrice is hardcoded to 225000000000 wei.",
+      "advice": "Since Helicon (ACP-283) the C-Chain minimum gas price is set by validator vote and can change. Read the current fee from the RPC (eth_baseFee, eth_gasPrice, eth_feeHistory or eth_maxPriorityFeePerGas) instead of hardcoding it.",
+      "sources": [
+        "https://docs.avax.network/docs/rpcs/other/guides/txn-fees"
+      ],
+      "excerpt": "gasPrice: 225000000000,"
+    },
+    {
+      "file": "hardhat.config.ts",
+      "line": 82,
+      "column": 7,
+      "rule": "hardcoded-gas-price",
+      "severity": "warning",
+      "message": "gasPrice is hardcoded to 225000000000 wei.",
+      "advice": "Since Helicon (ACP-283) the C-Chain minimum gas price is set by validator vote and can change. Read the current fee from the RPC (eth_baseFee, eth_gasPrice, eth_feeHistory or eth_maxPriorityFeePerGas) instead of hardcoding it.",
+      "sources": [
+        "https://docs.avax.network/docs/rpcs/other/guides/txn-fees"
+      ],
+      "excerpt": "gasPrice: 225000000000,"
+    },
+    {
+      "file": "hardhat.config.ts",
+      "line": 88,
+      "column": 7,
+      "rule": "hardcoded-gas-price",
+      "severity": "warning",
+      "message": "gasPrice is hardcoded to 225000000000 wei.",
+      "advice": "Since Helicon (ACP-283) the C-Chain minimum gas price is set by validator vote and can change. Read the current fee from the RPC (eth_baseFee, eth_gasPrice, eth_feeHistory or eth_maxPriorityFeePerGas) instead of hardcoding it.",
+      "sources": [
+        "https://docs.avax.network/docs/rpcs/other/guides/txn-fees"
+      ],
+      "excerpt": "gasPrice: 225000000000,"
+    },
+    {
+      "file": "scripts/example.js",
+      "line": 22,
+      "column": 11,
+      "rule": "hardcoded-gas-price",
+      "severity": "warning",
+      "message": "gasPrice is hardcoded to 470000000000 wei.",
+      "advice": "Since Helicon (ACP-283) the C-Chain minimum gas price is set by validator vote and can change. Read the current fee from the RPC (eth_baseFee, eth_gasPrice, eth_feeHistory or eth_maxPriorityFeePerGas) instead of hardcoding it.",
+      "sources": [
+        "https://docs.avax.network/docs/rpcs/other/guides/txn-fees"
+      ],
+      "excerpt": "const gasPrice = 470000000000;"
+    }
+  ]
+}

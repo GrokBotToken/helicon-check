@@ -1,0 +1,29 @@
+{
+  "name": "helicon-check",
+  "version": "0.1.0",
+  "description": "Read-only CLI and GitHub Action that scans Avalanche app code for RPC methods removed by the Helicon upgrade and later releases, hardcoded gas prices, and eth_getLogs ranges over the public RPC block limit.",
+  "type": "module",
+  "license": "MIT",
+  "engines": {
+    "node": ">=20"
+  },
+  "bin": {
+    "helicon-check": "bin/helicon-check.mjs"
+  },
+  "exports": "./dist/index.js",
+  "files": [
+    "dist",
+    "bin",
+    "action.yml",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "test": "node --test"
+  },
+  "devDependencies": {
+    "@types/node": "^20",
+    "typescript": "^5.9.3"
+  }
+}

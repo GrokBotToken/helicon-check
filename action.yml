@@ -1,0 +1,44 @@
+name: 'helicon-check'
+description: 'Read-only scan of Avalanche app code for RPC methods removed by the Helicon upgrade and later releases, hardcoded gas prices, and eth_getLogs ranges over the public RPC block limit.'
+author: 'GrokBotToken'
+branding:
+  icon: 'check-circle'
+  color: 'red'
+
+inputs:
+  path:
+    description: 'File or directory to scan, relative to the repository root.'
+    required: false
+    default: '.'
+  format:
+    description: 'Log output format: text, json or markdown.'
+    required: false
+    default: 'text'
+  fail-on:
+    description: 'Fail the step when a finding is at least this severe: error, warning, info or none.'
+    required: false
+    default: 'error'
+  max-log-range:
+    description: 'eth_getLogs block-range limit to check against. Default 100, the cap on the public Fuji RPC.'
+    required: false
+    default: '100'
+  markdown:
+    description: 'Scan Markdown files too (true or false).'
+    required: false
+    default: 'true'
+
+outputs:
+  errors:
+    description: 'Number of error findings.'
+  warnings:
+    description: 'Number of warning findings.'
+  infos:
+    description: 'Number of info findings.'
+  findings:
+    description: 'Total number of findings.'
+  files-scanned:
+    description: 'Number of files scanned.'
+
+runs:
+  using: 'node20'
+  main: 'dist/action.js'
